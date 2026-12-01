@@ -1,0 +1,24 @@
+FORK & CORK — ANIMATED HOMEPAGE PACKAGE
+
+This is your Mobirise-exported website with a separate luxury motion layer added to the homepage.
+
+WHAT WAS ADDED
+- Champagne-gold sparkle movement in the desktop hero background.
+- Staged hero headline, supporting copy and CTA entrance.
+- Scroll-triggered reveal animations across homepage sections.
+- Gentle floating movement on Chef Kumar's About-section portrait.
+- Button sheen and hover lift.
+- Navigation underline micro-interactions.
+- Service card, project image, food gallery and video hover/reveal effects.
+- Reduced-motion accessibility support and mobile adjustments.
+
+HOW TO USE
+1. Extract the ZIP file.
+2. Upload the contents of the Site folder to your hosting location, preserving the folder structure.
+3. Open index.html to preview the homepage.
+4. Keep the assets/fork-cork-motion folder in place. The homepage loads its CSS and JavaScript from there.
+
+MOBIRISE NOTE
+The original Mobirise sections, content, assets and project pages have been retained. The motion layer is in separate files so it is easy to identify and maintain. If you make future changes in Mobirise and re-export, the two asset files and their stylesheet/script references may need to be copied into the new export again.
+
+The animation layer applies to index.html (homepage). Project detail pages are unchanged.
